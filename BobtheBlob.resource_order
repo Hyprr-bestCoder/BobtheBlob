@@ -1,0 +1,12 @@
+{
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"obj_button","order":10,"path":"objects/obj_button/obj_button.yy",},
+    {"name":"obj_slider","order":1,"path":"objects/obj_slider/obj_slider.yy",},
+    {"name":"Room0","order":8,"path":"rooms/Room0/Room0.yy",},
+    {"name":"num1","order":2,"path":"sprites/num1/num1.yy",},
+    {"name":"num2","order":3,"path":"sprites/num2/num2.yy",},
+    {"name":"spr_button","order":9,"path":"sprites/spr_button/spr_button.yy",},
+    {"name":"spr_slider1","order":7,"path":"sprites/spr_slider1/spr_slider1.yy",},
+  ],
+}
